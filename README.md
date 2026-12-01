@@ -38,7 +38,7 @@ Even without hardware, participants can complete the project's core learning and
 | Cohort | Pseudo-Lab Open Academy, Season 13 |
 | Project Period | **2026.10.04 – 2027.01.09** |
 | Structure | 12-week Core + 2-week Buffer / Research Transition |
-| Regular Meeting | Every **Sunday, 20:30–22:30** |
+| Regular Meeting | Every **Sunday, 20:30–22:00** |
 | Communication | Pseudo-Lab Discord `#Room-GH` |
 | Repository | `Pseudo-Lab/Sim2Real-Walking-Robot` |
 | License | MIT |
