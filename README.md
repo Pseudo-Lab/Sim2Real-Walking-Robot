@@ -821,20 +821,22 @@ We value **consistently asking, experimenting, documenting, and sharing** more.
 ### Issues
 
 ```text
-[WXX][track] Task
+[track] Task
 ```
 
 Example:
 
 ```text
-[W06][sim] Train condition B policy
+[sim] Train condition B policy
 ```
 
 ### Branches
 
 ```text
-wXX/track/short-description
+track/short-description
 ```
+
+Create one branch per task, for example `sim/isaacsim-model-import`. Open a pull request into `main` when the change is ready for review.
 
 ### Pull Requests
 
@@ -874,8 +876,8 @@ help wanted
 Sim2Real-Walking-Robot/
 │
 ├── simulation/
-│   ├── configs/
-│   └── envs/
+│   ├── mujoco/
+│   └── isaacsim/
 │
 ├── policies/
 │
@@ -883,7 +885,7 @@ Sim2Real-Walking-Robot/
 │
 ├── perturb/
 │
-├── eval/
+├── evaluation/
 │
 ├── docs/
 │   ├── literature/
